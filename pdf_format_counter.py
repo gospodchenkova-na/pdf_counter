@@ -141,8 +141,7 @@ def main():
                 c[(fmt, orient)] += 1
                 total_counter[(fmt, orient)] += 1
                 if fmt == "прочее":
-09:43
-other_sizes[dims] += 1
+                    other_sizes[dims] += 1
             rel = os.path.relpath(full, root)
             file_rows[rel] = c
             file_order.append(rel)
