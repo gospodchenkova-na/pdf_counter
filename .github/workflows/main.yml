@@ -1,0 +1,16 @@
+name: Build EXE
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pymupdf openpyxl pyinstaller
+      - run: pyinstaller --onefile --console --name pdf_format_counter pdf_format_counter.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pdf_format_counter
+          path: dist/pdf_format_counter.exe
