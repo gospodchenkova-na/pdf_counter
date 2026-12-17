@@ -148,7 +148,7 @@ def main():
     if len(sys.argv) > 1:
         root = sys.argv[1]
     elif getattr(sys, "frozen", False):
-09:10
+"09:10"
 root = os.path.dirname(sys.executable)
     else:
         root = os.path.dirname(os.path.abspath(__file__))
