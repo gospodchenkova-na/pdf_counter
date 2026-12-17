@@ -249,8 +249,7 @@ other_sizes[dims] += 1
     cell = ws.cell(row=r, column=col_total_pages, value=total_pages)
     cell.font = Font(bold=True)
     cell.fill = total_fill
-09:43
-cell.alignment = Alignment(horizontal="center")
+    cell.alignment = Alignment(horizontal="center")
     cell = ws.cell(row=r, column=col_a4_eq, value=total_a4_eq)
     cell.font = Font(bold=True)
     cell.fill = total_fill
